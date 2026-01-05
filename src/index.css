@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+#Notes::-webkit-scrollbar{
+    display: none;
+}
